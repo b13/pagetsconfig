@@ -13,6 +13,16 @@ For advanced use cases we created (and use) this extension.
 
 This extension enables advanced configuration options using Page TsConfig for special use cases.
 
+## Installation
+
+Install this extension via `composer req b13/pagetsconfig`. No further setup is required.
+
+| Extension version | TYPO3 versions                   |
+|-------------------|----------------------------------|
+| 3.2               | v11.5, v12.4, v13.4, v14         |
+| 3.1               | v11.5, v12.4, v13.4              |
+| 3.0               | v11.5, v12.4                     |
+
 ## Use cases for this extension
 
 ### Changing configuration for a field
